@@ -4,6 +4,10 @@
 
 Real-time energy monitoring dashboard for MT681 smart meters via Tasmota MQTT.
 
+## Screenshots
+
+![Live power dashboard](static/img/screenshot.png)
+
 ## Hardware
 
 - MT681 smart meter (or compatible SML meter)
